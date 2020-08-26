@@ -1,1 +1,5 @@
-Welcome to the term-js wiki!
+# API Reference
+
+- [createProgram](createProgram)
+- [Terminal](Terminal)
+- [TerminalHistory](TerminalHistory)
